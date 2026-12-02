@@ -21,7 +21,11 @@ function escapeHtml(value) {
     .replaceAll('>', '&gt;')
 }
 
-function buildHeadTags(route) {
+function serializeStructuredData(data) {
+  return JSON.stringify(data).replaceAll('<', '\\u003c')
+}
+
+function buildHeadTags(route, structuredData) {
   const url = getCanonicalUrl(route.path)
   const title = escapeHtml(route.title)
   const description = escapeHtml(route.description)
@@ -35,10 +39,11 @@ function buildHeadTags(route) {
     `<meta property="og:description" content="${description}" />`,
     `<meta name="twitter:title" content="${title}" />`,
     `<meta name="twitter:description" content="${description}" />`,
+    `<script type="application/ld+json" id="structured-data">${serializeStructuredData(structuredData)}</script>`,
   ].join('\n    ')
 }
 
-function renderDocument(template, route, appMarkup) {
+function renderDocument(template, route, appMarkup, structuredData) {
   if (!TITLE_PATTERN.test(template) || !EMPTY_ROOT_PATTERN.test(template)) {
     throw new Error('dist/index.html does not match the expected Vite shell.')
   }
@@ -46,7 +51,7 @@ function renderDocument(template, route, appMarkup) {
   return template
     .replace(TITLE_PATTERN, () => '')
     .replace(SEO_TAG_PATTERN, () => '')
-    .replace('</head>', () => `    ${buildHeadTags(route)}\n  </head>`)
+    .replace('</head>', () => `    ${buildHeadTags(route, structuredData)}\n  </head>`)
     .replace(EMPTY_ROOT_PATTERN, () => `<div id="root">${appMarkup}</div>`)
 }
 
@@ -78,10 +83,11 @@ try {
   const { renderPage } = await import(pathToFileURL(path.join(ssrOutDir, 'entry-server.mjs')).href)
 
   for (const route of ROUTE_META) {
-    const html = renderDocument(template, route, renderPage(route.path))
+    const { html, structuredData } = renderPage(route.path)
+    const pageHtml = renderDocument(template, route, html, structuredData)
     const outputPath = path.join(distDir, route.path, 'index.html')
     await mkdir(path.dirname(outputPath), { recursive: true })
-    await writeFile(outputPath, html)
+    await writeFile(outputPath, pageHtml)
   }
 } finally {
   await rm(ssrOutDir, { recursive: true, force: true })

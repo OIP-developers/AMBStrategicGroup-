@@ -1,7 +1,7 @@
 import starImg from '../../imagesfolder/aboutpageimgs/outmodel/star.png'
 import './WhatWeDo.css'
 
-const cards = [
+export const cards = [
   { number: '01', label: 'Operate More Efficiently'      },
   { number: '02', label: 'Deliver faster and cleaner'    },
   { number: '03', label: 'Reduce manual overhead'        },

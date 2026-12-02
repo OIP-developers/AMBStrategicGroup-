@@ -22,7 +22,7 @@ import './AISolutions.css'
 //   { id: 8, title: 'AI E-commerce Assistant Suite', desc: '...', icon: icon8, reverse: true },
 // ]
 
-const solutions = [
+export const solutions = [
   {
     id: 1,
     title: 'AI Voice Receptionist',

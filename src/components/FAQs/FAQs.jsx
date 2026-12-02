@@ -3,7 +3,7 @@ import starImg from '../../imagesfolder/howitworks/howitworkstarimg.png'
 import faqIcon from '../../imagesfolder/faqsection/faqimg.png'
 import './FAQs.css'
 
-const defaultFaqs = [
+export const defaultFaqs = [
   {
     question: 'Can I request a custom AI solution?',
     answer: 'Yes. We specialize in building custom AI solutions tailored to your business needs. Whether you need sales automation, customer support, lead generation, workflow automation, or a completely unique AI system, we design and implement solutions that fit your goals and existing processes.',

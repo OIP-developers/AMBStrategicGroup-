@@ -3,7 +3,7 @@ import leftStarImg from '../../imagesfolder/medicaldental/Packages section/lefts
 import boxStarImg from '../../imagesfolder/medicaldental/Packages section/boxstar.png'
 import './MedSpaPackages.css'
 
-const packages = [
+export const packages = [
   {
     key: 'starter',
     title: 'Starter',

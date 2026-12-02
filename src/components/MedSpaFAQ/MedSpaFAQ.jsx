@@ -3,7 +3,7 @@ import sparkleImg from '../../imagesfolder/medicaldental/costofwaiting/star.webp
 import FAQs from '../FAQs/FAQs'
 import './MedSpaFAQ.css'
 
-const faqs = [
+export const faqs = [
   {
     question: 'How fast does it actually reply to leads?',
     answer: 'Under 60 seconds, day or night. That speed is the difference between booking the consult and watching the lead go to a competitor.',

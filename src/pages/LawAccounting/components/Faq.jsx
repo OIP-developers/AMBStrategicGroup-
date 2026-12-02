@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const FAQS = [
+export const FAQS = [
   {
     q: 'Is client information kept confidential?',
     a: 'Yes. We build with confidentiality, privilege-awareness, and governed data handling as the foundation and\n we show your team exactly how before launch.',

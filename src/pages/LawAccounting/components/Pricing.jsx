@@ -1,6 +1,6 @@
 import { BtnIcon, scrollToCalendar } from './Buttons.jsx'
 
-const PRICING = [
+export const PRICING = [
   {
     title: 'Capture',
     timeline: '7 days',

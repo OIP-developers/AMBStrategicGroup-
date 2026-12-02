@@ -3,7 +3,7 @@ import sparkleImg from '../../imagesfolder/medicaldental/costofwaiting/star.webp
 import FAQs from '../FAQs/FAQs'
 import './MedDentalFAQ.css'
 
-const faqs = [
+export const faqs = [
   {
     question: 'Is this HIPAA-conscious?',
     answer: 'Yes. We design workflows with HIPAA in mind and governance baked in, and we walk your team through exactly how patient data is handled before anything goes live.',
