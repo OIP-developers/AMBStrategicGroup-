@@ -1,5 +1,6 @@
 import { Routes, Route } from 'react-router-dom'
 import ScrollToTop            from './components/ScrollToTop/ScrollToTop'
+import Seo                    from './components/Seo/Seo'
 import HomePage               from './pages/HomePage'
 import AboutPage              from './pages/AboutPage'
 import BusinessTransformationPage from './pages/BusinessTransformationPage'
@@ -18,6 +19,7 @@ function App() {
   return (
     <>
       <ScrollToTop />
+      <Seo />
       <Routes>
       <Route path="/"                        element={<HomePage />} />
       <Route path="/about"                   element={<AboutPage />} />

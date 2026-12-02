@@ -1,0 +1,29 @@
+# AMB Strategic Group
+
+> AMB Strategic Group is a woman-owned consulting firm helping organizations fix broken processes, modernize operations, and implement AI where it actually creates impact, not noise.
+
+AMB Strategic Group was built on the belief that most organizations fail because of execution gaps, not bad ideas. The firm offers business transformation consulting (strategy, systems, governance, and AI), a set of eight AI systems built for each client's business, and industry-specific AI solutions for medical and dental practices, med spas, and law and accounting firms. Founder: Azra Rehan.
+
+The About page reports these figures: 15+ years of practice, 10+ public-sector agencies transformed, a 35% average operational efficiency lift, and $80M+ of infrastructure under governance.
+
+Contact: info@ambstrategicgroup.com, +1 971-424-7685. Visitors can book a strategy call from the Contact page.
+
+## Main pages
+
+- [Home](https://www.ambstrategicgroup.com/): Driving business transformation through strategy, systems, and AI.
+- [About Us](https://www.ambstrategicgroup.com/about): Why AMB was built, the founder, the operating model, and track record.
+- [Business Transformation](https://www.ambstrategicgroup.com/business-transformation): Five disciplines for modernizing operations, embedding governance, and unlocking the practical value of AI.
+- [AI Automation](https://www.ambstrategicgroup.com/ai-automation): Eight AI systems built for your business.
+- [FAQs](https://www.ambstrategicgroup.com/faqs): Common questions about custom AI solutions, setup, integration, and support.
+- [Contact](https://www.ambstrategicgroup.com/contact): Book a strategy call or get in touch.
+
+## Industries
+
+- [Medical & Dental](https://www.ambstrategicgroup.com/medicaldental): AI phone, chat, and patient recall systems that answer every call and fill the schedule.
+- [Med Spa](https://www.ambstrategicgroup.com/med-spa): AI that answers DMs, forms, and missed calls and books consultations.
+- [Law & Accounting](https://www.ambstrategicgroup.com/law-accounting): AI-powered intake and client communication with confidentiality built in.
+
+## Legal
+
+- [Privacy Policy](https://www.ambstrategicgroup.com/privacy-policy)
+- [Terms of Service](https://www.ambstrategicgroup.com/terms-of-service)
