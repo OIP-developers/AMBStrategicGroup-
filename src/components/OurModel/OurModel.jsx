@@ -27,7 +27,7 @@ export default function OurModel() {
 
           <div className="our-model__cards">
             {cards.map((card) => (
-              <div key={card.label} className="our-model__card">
+              <div key={card.icon} className="our-model__card">
                 <span className="our-model__card-label">{card.label}</span>
                 <img src={card.icon} alt={card.label} className="our-model__card-icon" />
               </div>
